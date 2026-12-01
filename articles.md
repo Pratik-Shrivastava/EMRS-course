@@ -1,13 +1,13 @@
 # Articles of the Indian Constitution
 
-## The Union and its Territory
+## The Union and its Territory (1–4)
 * **Article 1** – Name and territory of the union.
 * **Article 2** – Admission and establishment of the new state.
 * **Article 3** – Formation of new states and alteration of areas, boundaries, and name of existing states.
 
 ---
 
-## Citizenship
+## Citizenship (5–11)
 * **Article 5** – Citizenship at the commencement of the constitution.
 * **Article 6** – Rights of citizenship of a certain person who has migrated to India from Pakistan.
 * **Article 10** – Continuance of rights of citizenship.
@@ -15,20 +15,20 @@
 
 ---
 
-## Fundamental Rights
+## Fundamental Rights (12–35)
 * **Article 12** – Definition of the state.
 * **Article 13** – Laws inconsistent with or in derogation of the fundamental rights.
 
 > **Note:** Initially, the Constitution of India provided 7 basic fundamental rights, now there are only 6. The Right to property U/A 31 was removed from the list of fundamental rights by 44th amendment act 1978. A legal right U/A 300–A was made and included in Part XII of the constitution.
 
-### Right to Equality
+### Right to Equality (14–18)
 * **Article 14** – Equality before the law.
 * **Article 15** – Prohibition of discrimination on the grounds of religion, race, caste, sex, or place of birth.
 * **Article 16** – Equality of opportunity in matters of public employment.
 * **Article 17** – Abolition of the untouchability.
 * **Article 18** – Abolition of titles.
 
-### Right to Freedom
+### Right to Freedom (19–22)
 * **Article 19** – Guarantees to all the citizens the six rights and they are:
   * **a** – Freedom of speech and expression.
   * **b** – Freedom to assemble peaceably and without arms.
@@ -41,26 +41,26 @@
 * **Article 21** – Protection of life and personal liberty.
 * **Article 22** – Protection against arrest and detention in certain cases.
 
-### Right against Exploitation
+### Right against Exploitation (23–24)
 * **Article 23** – Prohibition of traffic in human beings and forced labour.
 * **Article 24** – Prohibition of employment of children (Under the age of 14) in factories and mines.
 
-### Right to Freedom of Religion
+### Right to Freedom of Religion (25–28)
 * **Article 25** – Freedom of conscience and free profession, practice and propagation of religion.
 * **Article 26** – Freedom to manage religious affairs.
 * **Article 27** – Freedom as to pay taxes for promotion of any particular religion.
 * **Article 28** – Freedom from attending religious instruction.
 
-### Cultural and Educational Rights (Article 29 and Article 30)
+### Cultural and Educational Rights (29–30)
 * **Article 29** – Protection of interest of minorities.
 * **Article 30** – Right of minorities to establish and administer educational institutions.
 
-### Right to Constitutional Remedies (Article 32)
+### Right to Constitutional Remedies (32)
 * **Article 32** – Remedies for enforcement of Fundamental Rights.
 
 ---
 
-## Directive Principles of State Policy (DPSP)
+## Directive Principles of State Policy (DPSP) (36–51)
 * **Article 36** – Definition
 * **Article 37** – Application of DPSP
 * **Article 39A** – Equal justice and free legal aid
@@ -79,12 +79,12 @@
 
 ---
 
-## Fundamental Duties
+## Fundamental Duties (51A)
 > **Note:** There are 11 fundamental duties. 42nd amendment act 1976 added 10 fundamental duties. 86th amendment act 2002 added one more to the list.
 
 ---
 
-## The Union
+## The Union (52–151)
 * **Article 52** – The President of India
 * **Article 53** – Executive Power of the union
 * **Article 54** – Election of President
@@ -121,7 +121,7 @@
 
 ---
 
-## The States
+## The States (152–237)
 * **Article 153** – Governors of State
 * **Article 154** – Executive Powers of Governor
 * **Article 161** – Pardoning powers of the Governor
@@ -135,13 +135,13 @@
 
 ---
 
-## Panchayats
+## Panchayats (243–243O)
 * **Article 243A** – Gram Sabha
 * **Article 243B** – Constitution of Panchayats
 
 ---
 
-## Finance, Property, Contracts and Suits
+## Finance, Property, Contracts and Suits (264–300A)
 * **Article 266** – Consolidated Fund and Public Accounts Fund
 * **Article 267** – Contingency Fund of India
 * **Article 280** – Finance Commission
@@ -149,38 +149,38 @@
 
 ---
 
-## Trade, Commerce and Intercourse within the Territory of India
+## Trade, Commerce and Intercourse within the Territory of India (301–307)
 * **Article 301** – Freedom to trade, commerce, and intercourse
 * **Article 302** – Power of Parliament to impose restrictions on trade, commerce, and intercourse.
 
 ---
 
-## Services under the Union and the States
+## Services under the Union and the States (308–323)
 * **Article 312** – All– India–Service
 * **Article 315** – Public service commissions for the union and for the states
 * **Article 320** – Functions of Public Service Commission
 
 ---
 
-## Tribunals
+## Tribunals (323A–323B)
 * **Article 323A** – Administrative Tribunals
 
 ---
 
-## Elections
+## Elections (324–329A)
 * **Article 324** – Superintendence, direction and control of Elections to be vested in an Election Commission
 * **Article 325** – No person to be ineligible for inclusion in or to claim to be included in a special, electoral roll on grounds of religion, race, caste, or sex
 * **Article 326** – Elections to the house of the people and to the legislative assemblies of states to be on the basis of adult suffrage
 
 ---
 
-## Special Provisions relating to Certain Classes
+## Special Provisions relating to Certain Classes (330–342A)
 * **Article 338** – National Commission for the SC & ST
 * **Article 340** – Appointment of a commission to investigate the conditions of backward classes
 
 ---
 
-## Official Language
+## Official Language (343–351)
 * **Article 343** – Official languages of the Union
 * **Article 345** – Official languages or languages of a state
 * **Article 348** – Languages to be used in the Supreme Court and in the High Courts
@@ -188,29 +188,29 @@
 
 ---
 
-## Emergency Provisions
+## Emergency Provisions (352–360)
 * **Article 352** – Proclamation of emergency (National Emergency)
 * **Article 356** – State Emergency (President’s Rule)
 * **Article 360** – Financial Emergency
 
 ---
 
-## Miscellaneous
+## Miscellaneous (361–367)
 * **Article 361** – Protection of President and Governors
 
 ---
 
-## Amendment of the Constitution
+## Amendment of the Constitution (368)
 * **Article 368** – Powers of Parliaments to amend the constitution
 
 ---
 
-## Temporary, Transitional and Special Provisions
+## Temporary, Transitional and Special Provisions (369–392)
 * **Article 370** – Temporary Provision for the erstwhile State of J&K (diluted on August 5 & 6, 2019).
 * **Article 371 A** – Special provision with respect to the State of Nagaland
 * **Article 371 J** – Special Status for Hyderabad–Karnataka region
 
 ---
 
-## Short Title
+## Short Title (393–395)
 * **Article 393** – Short title – This Constitution may be called the Constitution of India
